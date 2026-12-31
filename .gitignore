@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# App runtime
+instance/
+out/
+*.db
+
+# Local model weights (huge — never commit)
+models/
+*.safetensors
+*.gguf
+*.bin
+
+# Env & secrets
+.env
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/

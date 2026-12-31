@@ -1,0 +1,157 @@
+{
+  "Cloud Engineer": {
+    "core": [
+      "aws", "ec2", "s3", "lambda", "iam", "vpc", "cloudformation", "cloudwatch",
+      "rds", "route53", "cloud", "infrastructure", "terraform", "docker",
+      "ci/cd", "github actions", "jenkins", "python", "bash", "linux", "git",
+      "monitoring", "automation", "security", "networking", "yaml", "json",
+      "rest api", "sql", "nginx", "scripting", "devops",
+      "infrastructure as code"
+    ],
+    "secondary": [
+      "kubernetes", "eks", "serverless", "elb", "auto scaling",
+      "high availability", "disaster recovery", "cost optimization", "sre",
+      "microservices", "grafana", "prometheus", "datadog", "ansible",
+      "puppet", "chef", "helm", "argocd", "incident management",
+      "load balancing", "dynamodb", "redis", "elasticsearch",
+      "system design", "troubleshooting", "compliance", "encryption",
+      "backup", "scalable", "resilient", "pipelines", "containers",
+      "virtualization", "api gateway", "sns", "sqs", "cloudflare",
+      "zero downtime", "observability", "logging", "dashboards",
+      "ssl", "tls", "vpn", "firewall", "dns", "tcp/ip", "vlan",
+      "performance tuning", "capacity planning", "documentation"
+    ]
+  },
+  "DevOps Engineer": {
+    "core": [
+      "ci/cd", "jenkins", "github actions", "terraform", "docker", "kubernetes",
+      "ansible", "linux", "bash", "python", "git", "aws", "monitoring",
+      "automation", "prometheus", "grafana", "yaml", "pipelines",
+      "infrastructure", "devops", "iac", "helm", "gitops", "argocd"
+    ],
+    "secondary": [
+      "eks", "ecs", "fargate", "serverless", "lambda", "s3", "iam", "vpc",
+      "cloudformation", "elk", "elasticsearch", "datadog", "nagios", "zabbix",
+      "microservices", "istio", "service mesh", "load balancing", "nginx",
+      "redis", "kafka", "rabbitmq", "site reliability", "sre", "incident",
+      "postmortem", "security", "hardening", "compliance", "backup",
+      "disaster recovery", "troubleshooting", "shell", "go", "golang",
+      "java", "api", "rest", "mqtt", "observability", "logging", "sonarqube",
+      "trivy", "snyk", "vault", "hashicorp", "packer", "octopus", "teamcity",
+      "circleci", "bitbucket", "azure devops", "gitlab", "openshift",
+      "virtualization", "vmware", "kvm", "networking", "tcp/ip", "dns",
+      "ssl", "tls", "performance", "scalable", "high availability"
+    ]
+  },
+  "AWS Cloud Engineer": {
+    "core": [
+      "aws", "ec2", "s3", "lambda", "iam", "vpc", "cloudformation",
+      "cloudwatch", "rds", "route53", "sqs", "sns", "dynamodb", "elb",
+      "auto scaling", "terraform", "cloud", "serverless", "high availability",
+      "monitoring", "security", "python", "boto3", "aws cli", "linux"
+    ],
+    "secondary": [
+      "eks", "ecs", "fargate", "aurora", "redshift", "glue", "athena",
+      "kinesis", "step functions", "systems manager", "guardduty",
+      "security hub", "inspector", "macie", "organizations", "control tower",
+      "backup", "disaster recovery", "cost optimization", "well architected",
+      "landing zone", "route 53", "api gateway", "cognito", "secrets manager",
+      "kms", "encryption", "docker", "kubernetes", "ci/cd", "devops",
+      "iac", "networking", "compliance", "troubleshooting", "ansible",
+      "cloudfront", "elasticache", "elasticsearch", "migration"
+    ]
+  },
+  "Cyber Security Analyst": {
+    "core": [
+      "security", "penetration testing", "vulnerability", "owasp", "siem",
+      "incident response", "risk", "compliance", "networking", "linux",
+      "python", "encryption", "firewall", "iam", "monitoring", "bash",
+      "nessus", "burp suite", "metasploit", "wireshark"
+    ],
+    "secondary": [
+      "kali linux", "ids", "ips", "soc", "threat hunting", "malware analysis",
+      "forensics", "phishing", "xss", "sqli", "idor", "ssrf", "csrf",
+      "osint", "nmap", "qualys", "rapid7", "splunk", "qradar", "sentinel",
+      "cisa", "cissp", "ceh", "oscp", "security+", "iso 27001", "nist",
+      "pci dss", "gdpr", "hipaa", "soc 2", "zero trust", "endpoint",
+      "patching", "hardening", "log analysis", "detection engineering",
+      "purple team", "red team", "blue team", "threat intelligence",
+      "risk assessment", "audit", "documentation"
+    ]
+  },
+  "Backend Developer": {
+    "core": [
+      "python", "rest api", "sql", "postgresql", "mongodb", "docker",
+      "git", "linux", "testing", "ci/cd", "microservices", "aws",
+      "javascript", "json", "apis", "backend", "flask", "django", "fastapi"
+    ],
+    "secondary": [
+      "redis", "kafka", "rabbitmq", "graphql", "grpc", "nginx", "kubernetes",
+      "terraform", "celery", "unit tests", "pytest", "tdd", "code review",
+      "refactoring", "performance", "caching", "scalable", "load balancing",
+      "authentication", "jwt", "oauth", "security", "websockets",
+      "socket.io", "elasticsearch", "mysql", "sqlite", "dynamodb",
+      "s3", "lambda", "ec2", "system design", "data structures",
+      "algorithms", "logging", "monitoring", "agile", "scrum"
+    ]
+  },
+  "Data Analyst": {
+    "core": [
+      "python", "sql", "pandas", "excel", "data visualization", "tableau",
+      "power bi", "statistics", "dashboards", "etl", "data analysis",
+      "reporting", "machine learning"
+    ],
+    "secondary": [
+      "numpy", "scikit-learn", "matplotlib", "seaborn", "plotly", "jupyter",
+      "postgresql", "mysql", "bigquery", "snowflake", "redshift", "spark",
+      "hadoop", "airflow", "dbt", "r", "sas", "looker", "data warehouse",
+      "data cleaning", "data modeling", "forecasting", "ab testing",
+      "regression", "clustering", "kpi", "stakeholder", "agile", "aws",
+      "glue", "athena", "sagemaker", "etl pipelines", "data pipelines"
+    ]
+  },
+  "Machine Learning Engineer": {
+    "core": [
+      "python", "machine learning", "deep learning", "pytorch", "tensorflow",
+      "scikit-learn", "pandas", "numpy", "model deployment", "aws",
+      "docker", "rest api", "nlp", "statistics"
+    ],
+    "secondary": [
+      "transformers", "hugging face", "llm", "rag", "langchain", "opencv",
+      "cnn", "rnn", "lstm", "xgboost", "lightgbm", "feature engineering",
+      "mlops", "mlflow", "kubeflow", "sagemaker", "airflow", "spark",
+      "kafka", "feature store", "model monitoring", "drift", "embedding",
+      "vector database", "fine-tuning", "prompt engineering", "gpu",
+      "cuda", "inference optimization", "tensorflow serving", "onnx",
+      "kubernetes", "ci/cd", "terraform", "api", "flask", "fastapi"
+    ]
+  },
+  "Software Engineer": {
+    "core": [
+      "python", "java", "javascript", "git", "sql", "data structures",
+      "algorithms", "rest api", "testing", "docker", "linux", "ci/cd",
+      "agile", "system design"
+    ],
+    "secondary": [
+      "react", "node.js", "typescript", "spring", "microservices",
+      "postgresql", "mongodb", "redis", "kafka", "aws", "kubernetes",
+      "terraform", "unit tests", "pytest", "code review", "refactoring",
+      "performance", "caching", "authentication", "jwt", "security",
+      "graphql", "grpc", "websockets", "logging", "monitoring", "scrum",
+      "object-oriented", "design patterns", "documentation"
+    ]
+  },
+  "Frontend Developer": {
+    "core": [
+      "javascript", "react", "html", "css", "typescript", "git", "ui",
+      "responsive design", "rest api", "webpack", "testing", "frontend"
+    ],
+    "secondary": [
+      "vue", "angular", "next.js", "redux", "tailwind", "sass", "less",
+      "figma", "accessibility", "seo", "performance", "jest", "cypress",
+      "node.js", "express", "graphql", "webpack", "vite", "es6",
+      "dom", "ajax", "axios", "bootstrap", "material-ui", "styled components",
+      "unit tests", "cross-browser", "mobile-first", "pwa", "websockets"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+Alex Johnson
+alex.johnson.dev@example.com
+Hyderabad, India
+LinkedIn: https://linkedin.com/in/alex-johnson-dev | +91 9876543210
+
+SUMMARY
+I am a cloud person who has worked with AWS for 2 years. I am a hard worker and a
+team player who is detail oriented.
+
+TECHNICAL SKILLS
+Cloud & Infrastructure: AWS EC2, S3, Lambda, IAM, VPC networking, CloudWatch
+monitoring, RDS, automation, JSON, encryption basics
+Observability: CloudWatch dashboards, logging, incident management, troubleshooting
+Coding: Python, Bash scripting, SQL, YAML, REST APIs, Linux, security fundamentals
+Tools: Terraform, Docker, Jenkins, GitHub Actions, Git, Nginx, Redis, load balancing,
+backup tools, cost dashboards
+
+WORK EXPERIENCE
+Cloud Support Associate | FinServe Cloud Labs Pvt Ltd | Mar 2023 - Present
+• I was responsible for managing EC2 instances and S3 storage buckets for client projects
+• Worked on IAM user policies and VPC network setups, helping the security team
+• Built a Python script that automated instance tagging, saving about 4 hours of manual
+  work every week
+• Monitor CloudWatch dashboards and raise incidents with detailed notes
+
+Junior DevOps Trainee | TechNova Systems | Jun 2021 - Feb 2023
+* Helped with CI/CD pipelines in Jenkins and GitHub Actions for 12 services
+* I assisted in Terraform module refactoring for our staging AWS account
+* Wrote Bash scripts to clean EBS volumes, saving 30% of storage cost
+
+PROJECTS
+Home Lab Cloud Deployment | Personal | 2024 - Present
+• Deployed a 3-tier web application on EC2 with an S3 static front end and RDS database
+• Automated the whole deployment with Python, Terraform, and a CI/CD pipeline in GitHub
+  Actions
+• Documented the VPC, security groups, and IAM roles in a runbook used by 5 friends
+
+CERTIFICATIONS
+* AWS Certified Cloud Practitioner | In Progress | Exam scheduled June 2026
+
+EDUCATION
+B.Tech Computer Science | JNTU Hyderabad | Aug 2017 - May 2021

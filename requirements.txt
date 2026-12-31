@@ -1,0 +1,12 @@
+# Core (required)
+flask>=3.0
+pypdf>=4.0
+
+# Pretty CLI output (recommended)
+rich>=13.0
+
+# Optional: local LLM polish engine (akashps/Qwen3-4B-CyberSec, ~8 GB)
+# Install with:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+#                pip install transformers
+# transformers>=4.45
+# torch>=2.2
