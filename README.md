@@ -6,6 +6,9 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-27%20passing-brightgreen)](tests/)
+[![Release](https://img.shields.io/badge/release-v2.0.0-blue)](../../releases/tag/v2.0.0)
+
+> 📊 **[Project board — v2.1 / v2.2 roadmap](https://github.com/users/Kgsflink/projects/3)** — track features, priorities and progress there. · **[v2.0.0 release notes](https://github.com/Kgsflink/resume-assistant/releases/tag/v2.0.0)**
 
 This is a full rebuild of the old "Resume + Job Assistant" Flask app into an **ATS-first optimizer**: instead of a rough match score, it now runs a real optimization loop (analyze → fix → re-score → repeat) against a transparent 100-point ATS rubric, plus an optional local LLM polish engine (**`akashps/Qwen3-4B-CyberSec`** from Hugging Face).
 
